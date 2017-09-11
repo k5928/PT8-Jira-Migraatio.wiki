@@ -24,7 +24,7 @@ Kuva 3. Valitaan palveluksi Github, mistä halutaan projekti tuoda.
   
 ## Github autentikointi  
   
-Seuraavaksi on kirjauduttava kuvan 4 tavoin omilla tunnuksilla sisään Githubiin. Tässä vaiheessa siis huomattava, että voit siirtää Githubista Jiraan projekteja, jotka olet merkannut seuraavasi tähdellä, mutta voit siis periaatteessa siirtää kaikkia avoimia projekteja. Kuvassa 5 todetaan onnistunut authentikointi Githubiin.  
+Seuraavaksi on kirjauduttava kuvan 4 tavoin omilla tunnuksilla sisään Githubiin. Kuvassa 5 todetaan onnistunut authentikointi Githubiin.  
 
 <img src="https://github.com/k5928/PT8-Jira-Migraatio/blob/master/4.JPG" width="500">  
      
@@ -36,7 +36,7 @@ Kuva 4. Kirjaudutaan Github-tunnuksilla
 Kuva 5. Onnistunut autentikointi Githubiin.  
 ## Repositoryn valinta  
   
-Seuraavaksi valitaan kuvan 6 kaltaisesti haluttu repository, mikä halutaan siirtää Jiraan. Pudotusvalikosta valitaan haluttu projekti tai luodaan uusi projekti, mihin haluttu repository liitetään. 
+Seuraavaksi valitaan kuvan 6 kaltaisesti haluttu repository, mikä halutaan siirtää Jiraan. Pudotusvalikosta valitaan haluttu projekti tai luodaan uusi projekti, mihin haluttu repository liitetään. Tässä vaiheessa siis huomattava, että voit siirtää Githubista Jiraan projekteja, jotka olet merkannut seuraavasi Githubissa tähdellä, mutta voit siis periaatteessa siirtää kaikkia avoimia projekteja.
 
 <img src="https://github.com/k5928/PT8-Jira-Migraatio/blob/master/6.JPG" width="500">  
   
