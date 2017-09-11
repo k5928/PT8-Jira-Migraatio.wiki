@@ -6,3 +6,4 @@
 3. [GitHub](https://github.com/k5928/PT8-Jira-Migraatio/wiki/Github)  
 4. [Siirrettävä projekti](https://github.com/k5928/PT8-Jira-Migraatio/wiki/Siirrett%C3%A4v%C3%A4-ohjelmistoprojekti)  
 5. [Migraatio](https://github.com/k5928/PT8-Jira-Migraatio/wiki/JIRA-Migraatio)
+6. [Projekti Jirassa](https://github.com/k5928/PT8-Jira-Migraatio/wiki/Ohjelmistoprojekti-siirrettyn%C3%A4-jiraan)
