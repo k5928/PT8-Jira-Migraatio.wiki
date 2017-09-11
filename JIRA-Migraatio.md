@@ -1,3 +1,9 @@
-Ensimmäisenä kirjauduin Jiraan saamillani adminuser tunnuksilla, jotka vaadittiin oman projektin luomiseksi. Loin uuden projektin K5928-project, sekä loin itselleni kyseiseen projektiin admintunnukset k5928.  
+Ensimmäisenä kirjauduin Jiraan saamillani adminuser tunnuksilla, jotka vaadittiin oman projektin luomiseksi. Loin uuden projektin K5928-project.  
 
-![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/1.JPG)
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/1.JPG)  
+
+Jirassa on työtä helpottamaan tarkoitettu työkalu, jonka avulla olemassa olevat projektit voidaan tuoda suoraan muutamista jo olemassa olevista palveluista, kuten Github. Tätä työkalua käytettiin tässäkin työssä.  
+
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/2.JPG)  
+
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/3.JPG) 
