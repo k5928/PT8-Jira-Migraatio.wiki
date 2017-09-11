@@ -6,4 +6,7 @@ Projektimuotoisessa työskentelyssä on tärkeää jakaa kokonaisuus pienempiin 
 
 Jira on hyvinkin organisaatioiden tarpeisiin muokattavissa oleva työkalu. Sen avulla projektipäälliköt voivat listata projektikohtaiset tehtävät, sekä jakaa tehtävät työntekijäkohtaiseksi. Sitä mukaan kun tehtävät valmistuvat, kuitataan ne tehdyksi, ja projektin valmistumisastetta voidaan seurata.
 
-Jiran käyttö ei rajoitu pelkästään projektinhalintaan vaan sitä voidaan käyttää myös muuhun organisaatioiden viestintään, asiakastukeen ja raportointiin. Tässä harjoitustyössä keskitytään sen käyttöönottoon kun siirretään olemassa oleva ohjelmistokehitysprojekti toimimaan Jirassa.
+Jiran käyttö ei rajoitu pelkästään projektinhalintaan vaan sitä voidaan käyttää myös muuhun organisaatioiden viestintään, asiakastukeen ja raportointiin. Tässä harjoitustyössä keskitytään sen käyttöönottoon kun siirretään olemassa oleva ohjelmistokehitysprojekti toimimaan Jirassa.  
+
+
+[Takaisin](https://github.com/k5928/PT8-Jira-Migraatio/wiki)
