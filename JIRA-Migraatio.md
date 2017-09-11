@@ -7,3 +7,13 @@ Jirassa on työtä helpottamaan tarkoitettu työkalu, jonka avulla olemassa olev
 ![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/2.JPG)  
 
 ![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/3.JPG) 
+
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/4.JPG) 
+
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/5.JPG) 
+
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/6.JPG) 
+
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/7.JPG) 
+
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/8.JPG) 
