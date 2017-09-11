@@ -1,4 +1,4 @@
-# JIRA
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/JIRA.png?raw=true)
 
 Jira on ohjelmistoyrityksen Atlassianin valmistama kaupallinen tehtävienhallintaohjelmisto, jonka avulla huolehditaan siitä, että projektien kaikki tehtävät tulevat suoritetuksi.
 
