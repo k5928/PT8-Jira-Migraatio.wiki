@@ -49,11 +49,13 @@ Kuva 7. Projekti valuu Jiraan.
   
 ## Issueiden määrittely  
   
-Seuravaksi Jira tunnistaa, että Githubin Issueissa on erilaisia labeleita, joiden avulla määritellään onko kyseessä esim. bugi, kehitysehdotus vai jokin muu. Nämä labelit luokitellaan Jira-specifiksi labeleiksi, jotta kaikki bugit näkyvät Jirassa bugina, kaikki kehitysehdotukset kehitysehdotuksina, kaikki tehtävät tehtävinä jne. Kuvassa  8 nähdään siirtynyt Github projekti Jirassa, sekä siihen kuuluvat Issuet. Issueita oli kaikenkaikkiaan 117kpl, Githubista löytyy sama määrä Issueita, eli kaikki Issuet siirtyivät mukana, niin suljetut kuin avoimetkin.  
+Seuravaksi Jira tunnistaa, että Githubin Issueissa on erilaisia labeleita, joiden avulla määritellään onko kyseessä esim. bugi, kehitysehdotus vai jokin muu. Nämä labelit määritellään uudelleen Jiran mukaan, jotta kaikki bugit näkyvät Jirassa bugina, kaikki kehitysehdotukset kehitysehdotuksina, kaikki tehtävät tehtävinä jne.   
+Kuvassa  8 nähdään siirtynyt Github projekti Jirassa, sekä siihen kuuluvat Issuet. Issueita oli kaikenkaikkiaan 117kpl, Githubista löytyy sama määrä Issueita, eli kaikki Issuet siirtyivät mukana, niin suljetut kuin avoimetkin.  
 
    
 
 <img src="https://github.com/k5928/PT8-Jira-Migraatio/blob/master/8.JPG" width="500">  
+  
 Kuva 8. Jirassa näkyvät Issuet   
 
 [Takaisin](https://github.com/k5928/PT8-Jira-Migraatio/wiki) 
