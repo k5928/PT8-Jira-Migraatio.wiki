@@ -1,4 +1,4 @@
-#JIRA
+# JIRA
 
 Jira on ohjelmistoyrityksen Atlassianin valmistama kaupallinen tehtävienhallintaohjelmisto, jonka avulla huolehditaan siitä, että projektien kaikki tehtävät tulevat suoritetuksi.
 
