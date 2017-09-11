@@ -1,5 +1,6 @@
 Ensimmäisenä kirjauduin Jiraan saamillani adminuser tunnuksilla, jotka vaadittiin oman projektin luomiseksi. Loin uuden projektin K5928-project. Kuvassa 1 luon uuden projektin.
 
+<img src="https://github.com/k5928/PT8-Jira-Migraatio/blob/master/1.JPG" width="150">
 ![Valitaan Create Project](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/1.JPG)  
 Kuva 1. Luodaan projekti, Create Project.  
     
@@ -30,4 +31,6 @@ Kuva 5. Onnistunut autentikointi Githubiin.
 
 ![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/7.JPG) 
 
-![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/8.JPG) 
+![](https://github.com/k5928/PT8-Jira-Migraatio/blob/master/8.JPG)  
+
+[Takaisin](https://github.com/k5928/PT8-Jira-Migraatio/wiki) 
